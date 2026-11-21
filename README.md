@@ -19,6 +19,7 @@ Application source code lives in the individual project repos (`mgit`, `phnx`, e
 brew tap protibimbok/pkg-dist
 brew install mgit
 brew install phnx
+brew install concurtui
 # vpn is apt/AUR only (no macOS builds)
 ```
 
@@ -40,12 +41,13 @@ sudo apt update
 sudo apt install mgit
 sudo apt install phnx
 sudo apt install vpn
+sudo apt install concurtui
 ```
 
 ## Maintainer workflow
 
 ```
-mgit/phnx/vpn-tui tag push
+mgit/phnx/vpn-tui/concurtui tag push
     → GitHub Release (binaries + .deb)
     → repository_dispatch to pkg-dist
     → update Casks/ (skipped when no darwin builds)
@@ -61,7 +63,7 @@ mgit/phnx/vpn-tui tag push
 | `GPG_PRIVATE_KEY` | APT repo signing subkey (armored, for CI) — optional until Phase 4 |
 | `GPG_PASSPHRASE` | Passphrase for the signing subkey |
 
-### Required GitHub secrets (source repos: mgit, phnx, vpn-tui)
+### Required GitHub secrets (source repos: mgit, phnx, vpn-tui, concurtui)
 
 | Secret | Purpose |
 |--------|---------|

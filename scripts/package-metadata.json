@@ -16,5 +16,11 @@
     "description": "TUI for managing Surfshark WireGuard connections",
     "homepage": "https://github.com/protibimbok/vpn-tui",
     "platforms": ["linux_amd64", "linux_arm64", "linux_amd64.deb", "linux_arm64.deb"]
+  },
+  "concurtui": {
+    "repo": "protibimbok/concurtui",
+    "description": "Run several commands in parallel and switch between their output in a TUI",
+    "homepage": "https://github.com/protibimbok/concurtui",
+    "platforms": ["darwin_amd64", "darwin_arm64", "linux_amd64", "linux_arm64", "linux_amd64.deb", "linux_arm64.deb"]
   }
 }
