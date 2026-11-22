@@ -5,44 +5,44 @@ Origin: Protibimbok
 Label: Protibimbok Packages
 Suite: stable
 Codename: stable
-Date: Thu, 29 Oct 2026 15:16:20 UTC
+Date: Sun, 22 Nov 2026 03:24:24 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Protibimbok tool packages
 MD5Sum:
- a82b072b0bf7dca9f248f6a169e2c475 1586 main/binary-amd64/Packages
- e14ede04850ee67a6464bbf62870d366 801 main/binary-amd64/Packages.gz
+ f681f197f13e2c6074b167c748fcd790 2111 main/binary-amd64/Packages
+ ec4e50bd223f624f21623fc55af888ea 983 main/binary-amd64/Packages.gz
  ef04bfcf72812931b0a43c6e604917ef 139 main/binary-amd64/Release
- 8825ce1383860d110fd864355d611a7a 1586 main/binary-arm64/Packages
- 7db1014231b84a8c3a717a184b452e35 799 main/binary-arm64/Packages.gz
+ 76747311e598c3a251e6bfd289ccdbc5 2111 main/binary-arm64/Packages
+ 2b5c9f8d65d48b98333408811832cada 985 main/binary-arm64/Packages.gz
  1ad68282eeece2ac814e2dfff78843e7 139 main/binary-arm64/Release
 SHA1:
- aad86ca797208989061a28b00ec63a3fb2d48123 1586 main/binary-amd64/Packages
- 5950ca96d91f234a6938aa706122fc02405a44cb 801 main/binary-amd64/Packages.gz
+ 4b5b0a4c3b4136b32356e2979a66296a041b47d1 2111 main/binary-amd64/Packages
+ 95f6e204f0863e78ed8a88a2ae350c2bdd3d835d 983 main/binary-amd64/Packages.gz
  43d60a3c755c85175768b6c595ea6a1ea6a73acd 139 main/binary-amd64/Release
- 7bf5483fda4b07d0690218c8ae707bb7e6f8f729 1586 main/binary-arm64/Packages
- 3c5cc99900e1a3850b773080178255730f155ab6 799 main/binary-arm64/Packages.gz
+ 7b478c0d9a55effac95b7a9a655622b823378c9e 2111 main/binary-arm64/Packages
+ 52d50c347c85be6ca885e968be5731ad5566882e 985 main/binary-arm64/Packages.gz
  317a8be0adab1dcd6edfbef41e88daa337c51b7b 139 main/binary-arm64/Release
 SHA256:
- d41961479d6a2359ec1afb984fa853fe0bb89b5f809356098f63913e576acf94 1586 main/binary-amd64/Packages
- 05560de88f9053b46a3c41010d81909f7d74c45f19c75be3bd6d7b3377d91476 801 main/binary-amd64/Packages.gz
+ ccb7ce052c3a2b29b460a313606d14204abff98c8d1778158aa21b32c0295a3b 2111 main/binary-amd64/Packages
+ 31ee15827d5e3c0549c4e8802ded9b3569798c818f37ec01e9f2f4eab805793b 983 main/binary-amd64/Packages.gz
  40c36842603d84f1f8ca7623fae93a19c0beb0f5a4f026020e568d21672b880e 139 main/binary-amd64/Release
- d8d9a4be2cb4921bafe8e83ab190115f3b1ec2f732c876fddf400c7e255d40d8 1586 main/binary-arm64/Packages
- 3053f71cf5f937fc48ac874e9ec59dd223c35bd294f3f7baf2c56d1cca48ec40 799 main/binary-arm64/Packages.gz
+ 6f96337b00f058b5359f79cd2cd3dc606b7de014f3e3bfacb46a1d00a622333d 2111 main/binary-arm64/Packages
+ a44e2ac3100ea03d4251cfcea6e610eee41b6323f4a73c0238e43d0d9f524ac4 985 main/binary-arm64/Packages.gz
  94b51974454b479cecb101663df40b4b6b9f5547fa6d729452314c78257b6d27 139 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEZS1jSHfAkTQ88xTEplpXYsQY1FcFAmrjY0UACgkQplpXYsQY
-1Ffd1w/9FSS4Ct1lrGrfsTqyzQ9Cmhsd+jK2oM21tvoyeZh+JTyU3CrfKo7i3lFb
-9d66wdArybpZhMDJeKQKLnpTcJnoYZa2NPeT9s5MPolJ/dQ5pe68yYWY6RlK/9c6
-qeU1uXPzqMQGTeAHtvUUKEDINShB3e+4rH0GUbVWw9Cyj7v0LXD2K5EPvtcHhlyp
-+AycO4prBmA49Ao0B1sjH36EtRJCoNt/cmAtvtp00jiY7fpHrgRLeQU7TcCA9u8r
-QrvBKE3U8MagBMLIqVJZn62mz1jCso1zkOuJHQ+p/jv3IOJnrag1QPO8BSR8H44I
-ZoLvubJPduOIkIXHZP1onKVdF/PWn0PNMayjlTIcXuWytO2qeCpkDD9JzHdQ6vVD
-ImDO8lYljDTIT1ydK+JI3DCmoFycGiWdO5/+gHyHmfh7Zqjwj7jwcJ/Wma18tUw8
-Z36ZmiG8HedaQoHHux2LFrdveSnTyHWg2ndfVvDm3LvjATMSQ5giqZQl58YtTtAO
-1Z9Gzi/uS60D5ccObwvikwJN8vZ+SBKdGi9rZWb6GgxkTAsTpjH/Q3Q894kvhJz7
-viJBZKGN3TlACKF+wHRyIW82VxiP+36p5cRmyxTisavl/DQ9ERl9cFFAP8R3x/kJ
-DX0HpD/PI5zVSMz17W/PilCH8r7+VLkTLHC0Nk+AP4Fp4z5bwzw=
-=3VDO
+iQIzBAEBCgAdFiEEZS1jSHfAkTQ88xTEplpXYsQY1FcFAmsCYGgACgkQplpXYsQY
+1Fe8NRAAhCZriy2j0kjjV0v7jkPhpMefLjlXQuOFhar18f6dLgEsr0WM2hsXcI1Z
+0kZlwJ2PRaQop6p9xlHuPqIZCAFwNvSvlwEry35YxBWh88X9P0q7RBIGdk/+LNW2
+fN2+rqWv2HDCCXjb/Oso0m8dRFresY3SiuU2rNfAO81UrvRkcAZCccvRD94BPbHl
+CIrLCoZdJepF4b/+ZVnRzvQCL4Yzsz5odkqan76hXqhnEpkzerZLFyMJ+ecAUbBx
+YZoCe8rR2WPv+AMHTHMCMdrYTuH+wp1q6BXyIToB6NZHdmfs/sL/+hFS2hRZ4+gQ
+ZNPVrZimDlnXHCwtkXqsjTYmMcAU9zKdDiacE1iJxLQSSMc8NJNtzjL3rms2b6fn
+aO0XYzW4IqwC0GCKc6H5zHZRjqakbNX7BBvHlV11Oi6Z7H/se+mFV0NjBy423rU7
+VzHy+Z1fgLCnC4282LeD8gX6q6LPC1hCrbrzmGK+KNLYAimY2G5wNIhqRylsLObv
+rcPb/Td2L3xl8xUkWvWfriw7ubFj5Fjg9bekWCEB5Qk41Sju3HnsT6jfA19THzjp
+dOZSM8osGwNL1xOLSqVEvVKI4bVeXlMNPWdTdjFDKLLXrVmXqVYepGVK2Mkgq6hp
+rtihNKk6g8UDNiRLijY/5h6uH11yv9rKe918L/IiDp2pPFclx7g=
+=FUeN
 -----END PGP SIGNATURE-----
