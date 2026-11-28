@@ -2,28 +2,28 @@ Origin: Protibimbok
 Label: Protibimbok Packages
 Suite: stable
 Codename: stable
-Date: Sun, 22 Nov 2026 03:24:24 UTC
+Date: Sat, 28 Nov 2026 07:42:00 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Protibimbok tool packages
 MD5Sum:
- f681f197f13e2c6074b167c748fcd790 2111 main/binary-amd64/Packages
- ec4e50bd223f624f21623fc55af888ea 983 main/binary-amd64/Packages.gz
+ 710d0b69671fb974b674dac963fd21c7 2111 main/binary-amd64/Packages
+ d1da9b411b0c5e5c2a30136a55490034 987 main/binary-amd64/Packages.gz
  ef04bfcf72812931b0a43c6e604917ef 139 main/binary-amd64/Release
- 76747311e598c3a251e6bfd289ccdbc5 2111 main/binary-arm64/Packages
- 2b5c9f8d65d48b98333408811832cada 985 main/binary-arm64/Packages.gz
+ 1e49c835c679443a6d653b28c68807cc 2111 main/binary-arm64/Packages
+ 5d1c2255a85c348020b49e91f54df0ee 987 main/binary-arm64/Packages.gz
  1ad68282eeece2ac814e2dfff78843e7 139 main/binary-arm64/Release
 SHA1:
- 4b5b0a4c3b4136b32356e2979a66296a041b47d1 2111 main/binary-amd64/Packages
- 95f6e204f0863e78ed8a88a2ae350c2bdd3d835d 983 main/binary-amd64/Packages.gz
+ b8f7648af839c1eec7425cb30989b6936ae22dad 2111 main/binary-amd64/Packages
+ 8b7af5781a802de862f31d83d0d10ef99ca6d567 987 main/binary-amd64/Packages.gz
  43d60a3c755c85175768b6c595ea6a1ea6a73acd 139 main/binary-amd64/Release
- 7b478c0d9a55effac95b7a9a655622b823378c9e 2111 main/binary-arm64/Packages
- 52d50c347c85be6ca885e968be5731ad5566882e 985 main/binary-arm64/Packages.gz
+ 6ed0913e9f8ae56643887355bc86c671ff445a85 2111 main/binary-arm64/Packages
+ 78d2bfadadabd336913a3bf3af107313bf7adaef 987 main/binary-arm64/Packages.gz
  317a8be0adab1dcd6edfbef41e88daa337c51b7b 139 main/binary-arm64/Release
 SHA256:
- ccb7ce052c3a2b29b460a313606d14204abff98c8d1778158aa21b32c0295a3b 2111 main/binary-amd64/Packages
- 31ee15827d5e3c0549c4e8802ded9b3569798c818f37ec01e9f2f4eab805793b 983 main/binary-amd64/Packages.gz
+ 73ac3da4fcd36db866b68a43815819d352536f0e6568d87065d34dd90bda6276 2111 main/binary-amd64/Packages
+ 6855955a434688b81bd8a3c970a12bd6a98b1bfff8139cbe0f1e1a78a67f1209 987 main/binary-amd64/Packages.gz
  40c36842603d84f1f8ca7623fae93a19c0beb0f5a4f026020e568d21672b880e 139 main/binary-amd64/Release
- 6f96337b00f058b5359f79cd2cd3dc606b7de014f3e3bfacb46a1d00a622333d 2111 main/binary-arm64/Packages
- a44e2ac3100ea03d4251cfcea6e610eee41b6323f4a73c0238e43d0d9f524ac4 985 main/binary-arm64/Packages.gz
+ a8457d5808f2eb0fd44d42af2790c8f3903c91d681f56ccae383f3f702dde0ca 2111 main/binary-arm64/Packages
+ 3f5ecacc380775fbdc99e6f96e83754101229b26e1b0d9bc34508b8157beac7e 987 main/binary-arm64/Packages.gz
  94b51974454b479cecb101663df40b4b6b9f5547fa6d729452314c78257b6d27 139 main/binary-arm64/Release
