@@ -1,16 +1,16 @@
 Package: concurtui
-Version: 1.0.0
+Version: 2.0.0
 Architecture: arm64
 Maintainer: Saad <sakib.saad.khan@gmail.com>
-Installed-Size: 1185
+Installed-Size: 1317
 Homepage: https://github.com/protibimbok/concurtui
 Priority: optional
 Section: utils
-Filename: pool/main/c/concurtui/concurtui_1.0.0_arm64.deb
-Size: 656782
-SHA256: e564faf3a5b9b093f40baf669323cbd48cd1818bc3c6add647bbfc298f79ca2c
-SHA1: 0974ab14ac46999124f714e48f356a27f1338f99
-MD5sum: a73f4347261a6f3bbb9469aeac947890
+Filename: pool/main/c/concurtui/concurtui_2.0.0_arm64.deb
+Size: 722702
+SHA256: 46d0a4df231d6465de141f29e14103603241b676207627931665926fed065a0b
+SHA1: 782591f91fac0b6f6a9de854ef7d286eba5f9664
+MD5sum: e57bd00b216a7f2fa5873880f510971a
 Description: Run several commands in parallel and switch between their output in a TUI
 
 Package: mgit
